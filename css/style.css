@@ -254,7 +254,7 @@ button:focus-visible,
 
 
 
-/* hero */
+/* hero section */
 
 .hero-section {
 
@@ -306,7 +306,7 @@ button:focus-visible,
 
 
 
-/* headings */
+/* big headings */
 
 .section-label {
 
@@ -322,7 +322,7 @@ button:focus-visible,
 
 
 
-/* pet cards */
+/* the cards of pets */
 
 .featured-pets,
 .available-pets {
@@ -400,7 +400,7 @@ button:focus-visible,
 
 
 
-/* green sections */
+/* greens sections */
 
 .mission-section,
 .help-section {
@@ -420,7 +420,7 @@ button:focus-visible,
 
 
 
-/* search area */
+/* search areas */
 
 .search-section {
 
@@ -695,7 +695,7 @@ button:focus-visible,
 
 }
 
-/* accessibility motion setting */
+/* accessibillity motion setting */
 
 @media (prefers-reduced-motion: reduce) {
 
